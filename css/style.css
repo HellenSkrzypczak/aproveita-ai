@@ -86,6 +86,13 @@ section {
 	color: var(--texto-claro);
 }
 
+.aviso {
+	background: var(--areia);
+	border: 3px solid var(--amarelo);
+	padding: 12px 16px;
+	margin: 20px 0;
+}
+
 /* botões */
 .botao,
 button {
@@ -228,5 +235,9 @@ footer p {
 @media (min-width: 1000px) {
 	.cards {
 		grid-template-columns: repeat(4, 1fr);
+	}
+
+	.cards.tres {
+		grid-template-columns: repeat(3, 1fr);
 	}
 }
