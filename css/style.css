@@ -182,6 +182,57 @@ button:hover {
 	color: var(--texto);
 }
 
+.imagem.pequena {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	margin: 0 0 10px;
+	background: var(--areia);
+	border: none;
+}
+
+/* receitas */
+.busca {
+	width: 100%;
+	margin-bottom: 16px;
+	padding: 10px;
+	font-size: 16px;
+	border: 1px solid var(--borda);
+	border-radius: 6px;
+}
+
+.receitas {
+	margin-top: 16px;
+}
+
+.receitas .cards {
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.filtros {
+	background: white;
+	border: 1px solid var(--borda);
+	border-radius: 10px;
+	padding: 14px;
+	margin-bottom: 16px;
+}
+
+.filtros h2 {
+	font-size: 18px;
+	margin-top: 0;
+}
+
+.filtros p {
+	font-weight: bold;
+	margin: 0 0 6px;
+}
+
+.filtros label {
+	display: block;
+	margin-bottom: 4px;
+}
+
 /* rodapé */
 footer {
 	background: var(--verde-escuro);
@@ -229,6 +280,23 @@ footer p {
 
 	.cards {
 		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.receitas {
+		display: flex;
+		gap: 20px;
+		align-items: flex-start;
+	}
+
+	.filtros {
+		width: 180px;
+		flex-shrink: 0;
+		margin-bottom: 0;
+	}
+
+	.lista {
+		flex: 1;
+		min-width: 0;
 	}
 }
 
