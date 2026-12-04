@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* Paleta e fonte do projeto: viram classes como bg-verde-escuro, text-laranja, border-borda */
+@theme {
+	--font-sans: Arial, Helvetica, sans-serif;
+	--color-verde-escuro: #1F4D2B;
+	--color-verde: #2E7D3E;
+	--color-laranja: #B84A00;
+	--color-amarelo: #F2B84B;
+	--color-creme: #FFF9EF;
+	--color-areia: #F3ECDD;
+	--color-texto: #2B2B2B;
+	--color-texto-claro: #5A5A52;
+	--color-borda: #CFC6B2;
+}
+
+/* Classes do projeto: juntam várias classes do Tailwind num nome só */
+@layer components {
+
+	/* cabeçalho */
+	.logo {
+		@apply text-xl font-bold text-white;
+	}
+
+	.menu-link {
+		@apply inline-block rounded-full px-2.5 py-1 text-sm text-white hover:bg-verde;
+	}
+
+	.ativo {
+		@apply bg-verde;
+	}
+
+	/* títulos */
+	.titulo-pagina {
+		@apply mb-2.5 text-3xl font-bold text-verde-escuro md:text-4xl;
+	}
+
+	.titulo-secao {
+		@apply mt-8 mb-2.5 text-2xl font-bold text-verde-escuro;
+	}
+
+	.titulo-card {
+		@apply mb-2.5 text-lg font-bold leading-normal text-verde-escuro;
+	}
+
+	/* botões */
+	.botao {
+		@apply inline-block cursor-pointer rounded-full border-2 border-verde bg-verde px-6 py-2.5 font-bold text-white hover:border-verde-escuro hover:bg-verde-escuro;
+	}
+
+	.botao-claro {
+		@apply inline-block rounded-full border-2 border-verde-escuro bg-white px-6 py-2.5 font-bold text-verde-escuro hover:bg-areia;
+	}
+
+	/* cards */
+	.cards {
+		@apply grid grid-cols-1 gap-3.5 md:grid-cols-2 lg:grid-cols-4;
+	}
+
+	.cards-tres {
+		@apply grid grid-cols-1 gap-3.5 md:grid-cols-2 lg:grid-cols-3;
+	}
+
+	.card {
+		@apply rounded-lg border border-borda bg-white p-4;
+	}
+
+	.texto-card {
+		@apply mb-2 text-texto-claro last:mb-0;
+	}
+
+	.imagem-receita {
+		@apply mb-2.5 aspect-4/3 w-full rounded-lg object-cover;
+	}
+
+	/* aviso */
+	.aviso {
+		@apply my-5 bg-areia px-4 py-3;
+	}
+}
