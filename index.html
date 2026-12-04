@@ -4,86 +4,86 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Início - Aproveita Aí</title>
-	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/output.css">
 </head>
-<body>
+<body class="bg-creme font-sans leading-normal text-texto">
 
-	<header>
+	<header class="bg-verde-escuro px-4 py-2.5 md:flex md:items-center md:justify-between md:px-10 md:py-3">
 		<a class="logo" href="index.html">Aproveita Aí</a>
-		<nav>
-			<a href="index.html" class="ativo">Início</a>
-			<a href="conservacao.html">Conservação</a>
-			<a href="receitas.html">Receitas</a>
-			<a href="onde-doar.html">Onde doar</a>
-			<a href="calculadora.html">Calculadora</a>
-			<a href="sobre.html">Sobre</a>
+		<nav class="mt-2 md:mt-0">
+			<a class="menu-link ativo" href="index.html">Início</a>
+			<a class="menu-link" href="conservacao.html">Conservação</a>
+			<a class="menu-link" href="receitas.html">Receitas</a>
+			<a class="menu-link" href="onde-doar.html">Onde doar</a>
+			<a class="menu-link" href="calculadora.html">Calculadora</a>
+			<a class="menu-link" href="sobre.html">Sobre</a>
 		</nav>
 	</header>
 
-	<main>
-		<section class="inicio">
-			<div class="inicio-texto">
-				<h1>Comida boa não vai pro lixo</h1>
-				<p>Dicas, receitas e lugares para doar: um jeito simples de reduzir o desperdício na sua casa.</p>
+	<main class="mx-auto max-w-5xl px-4 pb-10 pt-2.5">
+		<section class="mt-5 mb-5 rounded-2xl bg-areia px-4 py-6 md:flex md:items-center md:gap-8 md:p-9">
+			<div class="md:flex-1">
+				<h1 class="titulo-pagina">Comida boa não vai pro lixo</h1>
+				<p class="my-4 text-texto-claro">Dicas, receitas e lugares para doar: um jeito simples de reduzir o desperdício na sua casa.</p>
 				<a class="botao" href="receitas.html">Ver receitas</a>
-				<a class="botao botao-claro" href="onde-doar.html">Onde doar</a>
+				<a class="botao-claro" href="onde-doar.html">Onde doar</a>
 			</div>
-			<div>
-        <img class="imagem" src="img/mesa_comida.jpg" alt="Mesa com comida">
-      </div>
+			<div class="md:flex-1">
+				<img class="mt-5 h-44 w-full rounded-lg border border-dashed border-borda bg-white object-cover md:mt-0 md:h-56" src="img/mesa_comida.jpg" alt="Mesa com comida">
+			</div>
 		</section>
 
-		<section>
-			<h2>O desperdício em números</h2>
+		<section class="mb-5">
+			<h2 class="titulo-secao">O desperdício em números</h2>
 			<div class="cards">
-				<div class="card numero">
-					<strong>1,05 bilhão</strong>
-					<p>de toneladas de comida foram desperdiçadas no mundo em 2022 (UNEP, 2024).</p>
+				<div class="card">
+					<strong class="block text-3xl font-bold text-verde-escuro">1,05 bilhão</strong>
+					<p class="mb-2 text-texto last:mb-0">de toneladas de comida foram desperdiçadas no mundo em 2022 (UNEP, 2024).</p>
 				</div>
-				<div class="card numero">
-					<strong>60%</strong>
-					<p>desse total vem das casas, não de mercados ou restaurantes (UNEP, 2024).</p>
+				<div class="card">
+					<strong class="block text-3xl font-bold text-verde-escuro">60%</strong>
+					<p class="mb-2 text-texto last:mb-0">desse total vem das casas, não de mercados ou restaurantes (UNEP, 2024).</p>
 				</div>
-				<div class="card numero">
-					<strong>41,6 kg</strong>
-					<p>de comida jogada fora por pessoa, por ano, no Brasil (Araujo et al., 2018).</p>
+				<div class="card">
+					<strong class="block text-3xl font-bold text-verde-escuro">41,6 kg</strong>
+					<p class="mb-2 text-texto last:mb-0">de comida jogada fora por pessoa, por ano, no Brasil (Araujo et al., 2018).</p>
 				</div>
-				<div class="card numero">
-					<strong>24,2%</strong>
-					<p>dos domicílios brasileiros tinham algum grau de insegurança alimentar em 2024 (Renaux; Pirrho, 2025).</p>
+				<div class="card">
+					<strong class="block text-3xl font-bold text-verde-escuro">24,2%</strong>
+					<p class="mb-2 text-texto last:mb-0">dos domicílios brasileiros tinham algum grau de insegurança alimentar em 2024 (Renaux; Pirrho, 2025).</p>
 				</div>
 			</div>
-			<p class="fonte">As referências completas estão na página <a href="sobre.html#fontes">Sobre</a>.</p>
+			<p class="my-4 text-sm text-texto-claro">As referências completas estão na página <a class="text-laranja underline" href="sobre.html#fontes">Sobre</a>.</p>
 		</section>
 
-		<section>
-			<h2>O que tem no site</h2>
+		<section class="mb-5">
+			<h2 class="titulo-secao">O que tem no site</h2>
 			<div class="cards">
 				<div class="card">
-					<h3>Conservação</h3>
-					<p>Como guardar cada tipo de alimento para durar mais.</p>
-					<a href="conservacao.html">Ver dicas</a>
+					<h3 class="titulo-card">Conservação</h3>
+					<p class="texto-card">Como guardar cada tipo de alimento para durar mais.</p>
+					<a class="text-laranja underline" href="conservacao.html">Ver dicas</a>
 				</div>
 				<div class="card">
-					<h3>Receitas</h3>
-					<p>Receitas com cascas, talos, pão amanhecido e sobras.</p>
-					<a href="receitas.html">Ver receitas</a>
+					<h3 class="titulo-card">Receitas</h3>
+					<p class="texto-card">Receitas com cascas, talos, pão amanhecido e sobras.</p>
+					<a class="text-laranja underline" href="receitas.html">Ver receitas</a>
 				</div>
 				<div class="card">
-					<h3>Onde doar</h3>
-					<p>Instituições de Chapecó que recebem alimentos.</p>
-					<a href="onde-doar.html">Ver lista</a>
+					<h3 class="titulo-card">Onde doar</h3>
+					<p class="texto-card">Instituições de Chapecó que recebem alimentos.</p>
+					<a class="text-laranja underline" href="onde-doar.html">Ver lista</a>
 				</div>
 				<div class="card">
-					<h3>Calculadora</h3>
-					<p>Quanto a sua casa joga fora por ano, em quilos e em reais.</p>
-					<a href="calculadora.html">Calcular</a>
+					<h3 class="titulo-card">Calculadora</h3>
+					<p class="texto-card">Quanto a sua casa joga fora por ano, em quilos e em reais.</p>
+					<a class="text-laranja underline" href="calculadora.html">Calcular</a>
 				</div>
 			</div>
 		</section>
 	</main>
 
-	<footer>
+	<footer class="bg-verde-escuro px-4 py-4 text-center text-sm text-creme">
 		<p>Projeto da disciplina de Desenvolvimento Web - ODS 12, meta 12.3</p>
 	</footer>
 
