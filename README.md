@@ -41,11 +41,8 @@ aproveita-ai/
 │   ├── input.css         (paleta, configuração e classes do Tailwind)
 │   └── output.css        (gerado pelo Tailwind)
 ├── js/
-│   ├── receitas.js       (cards, busca e filtro)
+│   ├── receitas.js       (busca e filtro)
 │   └── calculadora.js
-├── data/
-│   ├── receitas.json
-│   └── instituicoes.json
 ├── img/
 ├── package.json
 └── README.md

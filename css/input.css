@@ -90,4 +90,36 @@
 	.mapa {
 		@apply block h-64 w-full rounded-lg border-0 md:h-80;
 	}
+
+		.rotulo {
+		@apply mb-1 block font-bold;
+	}
+
+	.campo {
+		@apply mb-3.5 w-full rounded-md border border-borda bg-creme p-2 text-base;
+	}
+
+	.resultado {
+		@apply mt-6 rounded-2xl bg-verde-escuro p-6 text-center text-white shadow-lg;
+	}
+
+	.titulo-resultado {
+		@apply mb-4 text-xl font-bold;
+	}
+
+	.numeros {
+		@apply grid grid-cols-1 gap-3 md:grid-cols-3;
+	}
+
+	.numero {
+		@apply rounded-xl bg-white/10 p-4 text-sm;
+	}
+
+	.numero strong {
+		@apply mt-1 block text-2xl font-bold text-amarelo;
+	}
+
+	.nota-resultado {
+		@apply mt-4 text-sm text-white/80;
+	}
 }
