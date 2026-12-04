@@ -28,92 +28,92 @@
 				<aside class="mb-4 rounded-lg border border-borda bg-white p-3.5 md:mb-0 md:w-44 md:shrink-0">
 					<h2 class="titulo-card">Filtros</h2>
 					<p class="mb-1.5 font-bold">Ingrediente</p>
-					<label class="mb-1 block"><input type="checkbox"> Cascas</label>
-					<label class="mb-1 block"><input type="checkbox"> Talos</label>
-					<label class="mb-1 block"><input type="checkbox"> Folhas</label>
-					<label class="mb-1 block"><input type="checkbox"> Pão amanhecido</label>
-					<label class="mb-1 block"><input type="checkbox"> Arroz e sobras</label>
+					<label class="mb-1 block"><input type="checkbox" value="Cascas"> Cascas</label>
+					<label class="mb-1 block"><input type="checkbox" value="Talos"> Talos</label>
+					<label class="mb-1 block"><input type="checkbox" value="Folhas"> Folhas</label>
+					<label class="mb-1 block"><input type="checkbox" value="Pão amanhecido"> Pão amanhecido</label>
+					<label class="mb-1 block"><input type="checkbox" value="Arroz e sobras"> Arroz e sobras</label>
 				</aside>
 
 				<div class="md:min-w-0 md:flex-1">
-
-					<input class="mb-4 w-full rounded-md border border-borda bg-white p-3 text-base" type="text" placeholder="Buscar receita ou ingrediente..." aria-label="Buscar receita ou ingrediente">
+					<input id="busca" class="mb-4 w-full rounded-md border border-borda bg-white p-3 text-base" type="text" placeholder="Buscar receita ou ingrediente..." aria-label="Buscar receita ou ingrediente">
 
 					<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/bolo-com-casca-de-banana.jpg" alt="Bolo de casca de banana">
 							<h3 class="titulo-card">Bolo de casca de banana</h3>
 							<p class="texto-card">Cascas</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/farofa-de-talos.jpg" alt="Farofa de talos">
 							<h3 class="titulo-card">Farofa de talos</h3>
 							<p class="texto-card">Talos</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/rabanada-de-pao-dormido.jpg" alt="Rabanada de pão dormido">
 							<h3 class="titulo-card">Rabanada de pão dormido</h3>
 							<p class="texto-card">Pão amanhecido</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/bolinho-de-arroz.jpg" alt="Bolinho de arroz">
 							<h3 class="titulo-card">Bolinho de arroz</h3>
 							<p class="texto-card">Arroz e sobras</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/chips-de-casca-de-batata.png" alt="Chips de casca de batata">
 							<h3 class="titulo-card">Chips de casca de batata</h3>
 							<p class="texto-card">Cascas</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/pesto-de-folhas-de-cenoura.jpg" alt="Pesto de folhas de cenoura">
 							<h3 class="titulo-card">Pesto de folhas de cenoura</h3>
 							<p class="texto-card">Folhas</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/refresco-de-casca-de-abacaxi.jpg" alt="Refresco de casca de abacaxi">
 							<h3 class="titulo-card">Refresco de casca de abacaxi</h3>
 							<p class="texto-card">Cascas</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/torta-de-talos-e-sobras.jpg" alt="Torta de talos e sobras">
 							<h3 class="titulo-card">Torta de talos e sobras</h3>
 							<p class="texto-card">Talos</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/bolo-de-casca-de-laranja.jpg" alt="Bolo de casca de laranja">
 							<h3 class="titulo-card">Bolo de casca de laranja</h3>
 							<p class="texto-card">Cascas</p>
 						</article>
 						
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/bolinho-de-talo-de-brocolis.jpg" alt="Bolinho de talo de brócolis">
 							<h3 class="titulo-card">Bolinho de talo de brócolis</h3>
 							<p class="texto-card">Talos</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/croutons-de-pao-amanhecido.jpg" alt="Croutons de pão amanhecido">
 							<h3 class="titulo-card">Croutons de pão amanhecido</h3>
 							<p class="texto-card">Pão amanhecido</p>
 						</article>
 
-						<article class="card">
+						<article class="card receita">
 							<img class="imagem-receita" src="img/refogado-de-folhas-de-beterraba.jpg" alt="Refogado de folhas de beterraba">
 							<h3 class="titulo-card">Refogado de folhas de beterraba</h3>
 							<p class="texto-card">Folhas</p>
 						</article>
-						
+
 					</div>
+					<p id="sem-resultado" class="mt-4 text-texto-claro" hidden>Nenhuma receita encontrada.</p>
 				</div>
 			</div>
 		</section>
@@ -123,5 +123,6 @@
 		<p>Projeto da disciplina de Desenvolvimento Web - ODS 12, meta 12.3</p>
 	</footer>
 
+	<script src="js/receitas.js"></script>
 </body>
 </html>
