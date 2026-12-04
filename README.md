@@ -8,11 +8,20 @@ Projeto da disciplina de Desenvolvimento Web, alinhado à ODS 12 (meta 12.3).
 
 ## Tecnologias
 
-HTML, CSS e JavaScript
+HTML, Tailwind CSS (v4) e JavaScript
 
 ## Como rodar
 
-Abra o arquivo `index.html` no navegador ou acesse o link do GitHub Pages.
+Precisa do Node.js instalado. Na pasta do projeto:
+
+```
+npm install
+npm run build
+```
+
+O `npm run build` lê o `css/input.css` e gera o `css/output.css`, que é o arquivo que as páginas usam. Durante o desenvolvimento, `npm run watch` gera o CSS de novo a cada alteração salva. Depois é só abrir o `index.html` no navegador ou acessar o link do GitHub Pages.
+
+O `css/output.css` fica no repositório (a pasta `node_modules` não), para o site funcionar no GitHub Pages sem precisar do build.
 
 ## Wireframes
 
@@ -29,7 +38,8 @@ aproveita-ai/
 ├── calculadora.html
 ├── sobre.html
 ├── css/
-│   └── style.css
+│   ├── input.css         (paleta, configuração e classes do Tailwind)
+│   └── output.css        (gerado pelo Tailwind)
 ├── js/
 │   ├── receitas.js       (cards, busca e filtro)
 │   └── calculadora.js
@@ -37,6 +47,7 @@ aproveita-ai/
 │   ├── receitas.json
 │   └── instituicoes.json
 ├── img/
+├── package.json
 └── README.md
 ```
 
